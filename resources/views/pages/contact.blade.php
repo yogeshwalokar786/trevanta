@@ -48,13 +48,15 @@
     <div class="site-container">
       
       <!-- 2-COLUMN CONTACT LAYOUT -->
-      <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3.5rem; align-items: flex-start;">
+      <div class="contact-two-col">
         
         <!-- COLUMN 1: COMPREHENSIVE STUDY RFP FORM -->
-        <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 2.5rem; box-shadow: var(--shadow-sm);">
-          <span class="eyebrow-jss">STUDY INQUIRY &amp; RFP</span>
-          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Request a Clinical Trial Proposal</h2>
-          <p style="margin-bottom: 2rem;">Please submit your study outline. All discussions and protocol synopses are protected by strict corporate confidentiality.</p>
+        <div class="contact-form-card">
+          <div>
+            <span class="eyebrow-jss">STUDY INQUIRY &amp; RFP</span>
+            <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Request a Clinical Trial Proposal</h2>
+            <p style="margin-bottom: 2rem; text-align: justify;">Please submit your study outline. All discussions and protocol synopses are protected by strict corporate confidentiality.</p>
+          </div>
 
           @if(session('success'))
             <div style="background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 8px; padding: 1rem 1.25rem; color: #065f46; font-size: 0.95rem; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
@@ -165,12 +167,12 @@
         </div>
 
         <!-- COLUMN 2: DIRECT INQUIRIES & REGIONAL HOTLINES -->
-        <div>
+        <div class="contact-side-col">
           <!-- QUICK CONTACT CARD -->
-          <div style="background: var(--jss-navy); color: #ffffff; border-radius: var(--radius-md); padding: 2rem; margin-bottom: 2rem;">
+          <div style="background: var(--jss-navy); color: #ffffff; border-radius: var(--radius-md); padding: 2rem;">
             <span style="font-size: 0.75rem; font-weight: 700; color: var(--jss-orange); text-transform: uppercase; letter-spacing: 0.8px;">DIRECT ACCESS</span>
             <h3 style="color: #ffffff; margin-top: 0.25rem; font-size: 1.35rem;">General Inquiries</h3>
-            <p style="color: #cbd5e1; font-size: 0.95rem; margin-bottom: 1.5rem;">Our business development and medical directorates are available worldwide.</p>
+            <p style="color: #cbd5e1; font-size: 0.95rem; margin-bottom: 1.5rem; text-align: justify;">Our business development and medical directorates are available worldwide.</p>
 
             <div style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.95rem;">
               <div style="display: flex; align-items: center; gap: 0.75rem;">
@@ -189,12 +191,12 @@
           </div>
 
           <!-- PHARMACOVIGILANCE HOTLINE -->
-          <div style="background: #ffffff; border: 2px dashed var(--jss-orange); border-radius: var(--radius-md); padding: 1.75rem; margin-bottom: 2rem;">
+          <div style="background: #ffffff; border: 2px dashed var(--jss-orange); border-radius: var(--radius-md); padding: 1.75rem;">
             <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
               <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #ef4444; animation: pulse 2s infinite;"></span>
               <strong style="color: var(--jss-navy); font-size: 0.95rem;">24/7 Safety &amp; ICSR Reporting Hotline</strong>
             </div>
-            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem; text-align: justify;">
               For ongoing trial investigators reporting SUSARs, SAEs, or unexpected adverse drug events:
             </p>
             <p style="font-size: 0.95rem; font-weight: 700; color: var(--jss-orange); margin: 0;">
@@ -203,8 +205,8 @@
           </div>
 
           <!-- PHOTO CARD -->
-          <div class="split-photo-frame" style="margin-top: 1.5rem;">
-            <img src="{{ asset('images/doctor-consultation.jpg') }}" alt="Clinical Investigation Protocol Review" style="height: 220px;">
+          <div class="split-photo-frame contact-side-photo">
+            <img src="{{ asset('images/doctor-consultation.jpg') }}" alt="Clinical Investigation Protocol Review">
           </div>
 
         </div>
