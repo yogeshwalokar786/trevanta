@@ -149,7 +149,7 @@
             <span class="s-phase-tag">CORE PRINCIPLE 02</span>
             <h3>Reliability</h3>
             <p>
-              We here at Trevanta aim to ensure that all transactions, events, and business activities presented in the financial statements are reliable. We thrive to provide the best and safest practices with respect to adhering to the standards of the pharmaceutical and healthcare industry.
+              We believe reliability is built through accountability, consistency and professional commitment. We strive to fulfil our responsibilities, maintain transparent communication and deliver our services with diligence while respecting agreed timelines and client expectations.
             </p>
           </div>
 
