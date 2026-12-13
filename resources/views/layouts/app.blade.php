@@ -262,16 +262,10 @@
 
     <div class="footer-legal">
       <div class="site-container legal-flex">
-        @php
-          $rawCopyright = setting('footer_copyright', '');
-          $displayCopyright = (!$rawCopyright || str_contains($rawCopyright, 'Trevanta International Inc.'))
-            ? '© ' . date('Y') . ' Trevanta International Private Limited. All rights reserved.'
-            : $rawCopyright;
-        @endphp
         <p>
-          {{ $displayCopyright }}
+          {{ setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Private Limited. All rights reserved.') }}
           <span style="margin: 0 0.45rem; opacity: 0.5;">|</span>
-          Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: var(--jss-orange); font-weight: 600;">bluebasetechnologies</a>
+          Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: var(--jss-orange); font-weight: 600;">Bluebase Technologies</a>
         </p>
         <div class="legal-menu">
           <a href="{{ route('policy.show', 'privacy-statement') }}">Privacy Statement</a>
