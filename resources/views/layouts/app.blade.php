@@ -154,9 +154,14 @@
   <footer class="jss-footer">
     <div class="site-container footer-grid">
       <div class="f-brand">
-        <a href="{{ route('home') }}" class="jss-logo" aria-label="{{ setting('site_name', 'Trevanta International') }}" style="margin-bottom: 1.25rem;">
+        <a href="{{ route('home') }}" class="jss-logo" aria-label="{{ setting('site_name', 'Trevanta International') }}" style="margin-bottom: 0.85rem;">
           <img src="{{ asset(setting('site_logo_white', 'images/logo-white.png')) }}" alt="{{ setting('site_name', 'Trevanta International') }}" class="logo-img footer-logo">
         </a>
+        @if($siteTagline = setting('site_tagline', 'Global Reach, Regional Agility, Patient-Centric Clinical Research'))
+          <div style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--jss-orange); margin-bottom: 0.9rem; line-height: 1.45;">
+            {{ $siteTagline }}
+          </div>
+        @endif
         <p class="f-about">
           {{ setting('footer_about', 'A globally recognized Clinical Research Organization delivering multi-national trial management, high-volume patient recruitment, and comprehensive pharmacovigilance across international regulatory authorities.') }}
         </p>
