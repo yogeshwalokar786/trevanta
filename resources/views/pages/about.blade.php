@@ -51,18 +51,14 @@
         <div class="two-col-layout">
           <div>
             <span class="eyebrow-jss">WHO WE ARE</span>
-            <h2 style="font-size: 2.2rem; margin-bottom: 1.25rem;">About Us</h2>
+            <h2 style="font-size: 2.2rem; margin-bottom: 1.25rem;">Driving Clinical Research Forward Through Science, Expertise and Innovation</h2>
             
             <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-body); margin-bottom: 1.25rem;">
-              Trevanta is established by a team of highly-qualified clinical research industry professionals with diverse experience in pharmaceutical industry.
-            </p>
-
-            <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-body); margin-bottom: 1.25rem;">
-              Trevanta is a perfect blend of technology, innovation, and expertise, which enables to provide reliable, cost-effective and technology-driven services, solutions to our clients across the globe. Our commitment to quality and customer-focused approach bundled with outstanding expertise distinguishes us from others.
+              At Trevanta, we bring together scientific knowledge, industry experience, and technology-enabled processes to support the evolving requirements of clinical research. Our focus is on providing dependable, efficient, and cost-conscious solutions that align with the specific objectives of our clients. We emphasize professional excellence, transparent communication, and a quality-oriented approach in every engagement.
             </p>
 
             <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-body); margin-bottom: 0;">
-              Our world-class team of highly qualified and experienced workforce enables us to meet the client expectations and deliver projects within the timeframe. Our service portfolio enables us to provide an integrated solution for the management of clinical data right from its inception to completion.
+              Our team draws upon multidisciplinary knowledge and clinical research experience to support clients across various stages of clinical development. We aim to understand individual project requirements, coordinate activities effectively, and maintain a strong focus on accuracy, quality, and agreed timelines. Through our range of clinical research services, we strive to provide coordinated support from study planning and initiation through data management and study completion.
             </p>
           </div>
 
