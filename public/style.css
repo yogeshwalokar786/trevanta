@@ -5275,3 +5275,30 @@ img, video, iframe, embed, object {
     max-width: 90vw !important;
   }
 }
+
+/* ==========================================================================
+   GLOBAL CONTENT JUSTIFIED ALIGNMENT
+   ========================================================================== */
+main p,
+.subpage-hero p,
+.subpage-content p,
+.jss-section p,
+.home-contact-cards p,
+.contact-card-desc,
+.contact-banner-text,
+.jss-footer .f-about,
+.article-content-body,
+.article-content-body p,
+.article-content-body li,
+.article-rich-content p,
+.article-rich-content li,
+.article-content-wrapper p,
+.article-content-wrapper li,
+.rich-policy-body,
+.rich-policy-body p,
+.rich-policy-body li,
+.modal-box p,
+.career-modal-body p {
+  text-align: justify;
+  text-justify: inter-word;
+}
