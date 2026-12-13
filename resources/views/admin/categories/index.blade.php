@@ -109,7 +109,7 @@
                                   </div>
                                   <div class="form-group mb-0">
                                     <label class="font-weight-bold text-dark text-sm">Description</label>
-                                    <textarea name="description" rows="3" class="form-control" placeholder="Brief scope...">{{ $category->description }}</textarea>
+                                    <textarea name="description" rows="3" class="form-control">{{ $category->description }}</textarea>
                                   </div>
                                 </div>
                                 <div class="modal-footer border-top bg-light py-2 px-4 d-flex justify-content-between">
@@ -153,17 +153,17 @@
               @csrf
               <div class="form-group mb-3">
                 <label for="cat-name" class="font-weight-bold text-dark text-sm">Category Name <span class="text-danger">*</span></label>
-                <input type="text" name="name" id="cat-name" class="form-control" placeholder="e.g. Immuno-Oncology" required>
+                <input type="text" name="name" id="cat-name" class="form-control" required>
               </div>
 
               <div class="form-group mb-3">
                 <label for="cat-slug" class="font-weight-bold text-dark text-sm">Slug</label>
-                <input type="text" name="slug" id="cat-slug" class="form-control" placeholder="e.g. immuno-oncology">
+                <input type="text" name="slug" id="cat-slug" class="form-control">
               </div>
 
               <div class="form-group mb-4">
                 <label for="cat-desc" class="font-weight-bold text-dark text-sm">Description</label>
-                <textarea name="description" id="cat-desc" rows="3" class="form-control" placeholder="Optional brief description of this therapeutic discipline..."></textarea>
+                <textarea name="description" id="cat-desc" rows="3" class="form-control"></textarea>
               </div>
 
               <button type="submit" class="btn btn-primary btn-block shadow-sm">
@@ -193,15 +193,15 @@
         <div class="modal-body p-4">
           <div class="form-group mb-3">
             <label class="font-weight-bold text-dark text-sm">Category Name <span class="text-danger">*</span></label>
-            <input type="text" name="name" class="form-control" placeholder="e.g. Precision Medicine" required>
+            <input type="text" name="name" class="form-control" required>
           </div>
           <div class="form-group mb-3">
             <label class="font-weight-bold text-dark text-sm">Slug</label>
-            <input type="text" name="slug" class="form-control" placeholder="Leave blank to auto-generate">
+            <input type="text" name="slug" class="form-control">
           </div>
           <div class="form-group mb-0">
             <label class="font-weight-bold text-dark text-sm">Description</label>
-            <textarea name="description" rows="3" class="form-control" placeholder="Brief description..."></textarea>
+            <textarea name="description" rows="3" class="form-control"></textarea>
           </div>
         </div>
         <div class="modal-footer border-top bg-light py-2 px-4 d-flex justify-content-between">

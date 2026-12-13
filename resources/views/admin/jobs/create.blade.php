@@ -54,7 +54,7 @@
                 <label for="title" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                   Position Title <span class="text-danger">*</span>
                 </label>
-                <input type="text" name="title" id="title" class="form-control @error('title') is-invalid @enderror" placeholder="e.g. Clinical Research Associate II" value="{{ old('title') }}" required>
+                <input type="text" name="title" id="title" class="form-control @error('title') is-invalid @enderror" value="{{ old('title') }}" required>
               </div>
 
               <div class="row">
@@ -62,7 +62,7 @@
                   <label for="department" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                     Department
                   </label>
-                  <input type="text" name="department" id="department" class="form-control" placeholder="e.g. Clinical Operations, Biostatistics, QA" value="{{ old('department') }}">
+                  <input type="text" name="department" id="department" class="form-control" value="{{ old('department') }}">
                 </div>
 
                 <div class="col-md-6 mb-3">
@@ -84,14 +84,14 @@
                   <label for="location" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                     Location / Office Hub
                   </label>
-                  <input type="text" name="location" id="location" class="form-control" placeholder="e.g. Faridabad / Mumbai / Remote" value="{{ old('location') }}">
+                  <input type="text" name="location" id="location" class="form-control" value="{{ old('location') }}">
                 </div>
 
                 <div class="col-md-6 mb-3">
                   <label for="experience" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                     Required Experience
                   </label>
-                  <input type="text" name="experience" id="experience" class="form-control" placeholder="e.g. 2-5 Years, Senior Level" value="{{ old('experience') }}">
+                  <input type="text" name="experience" id="experience" class="form-control" value="{{ old('experience') }}">
                 </div>
               </div>
 
@@ -99,14 +99,14 @@
                 <label for="description" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                   Short Overview / Summary <span class="text-danger">*</span>
                 </label>
-                <textarea name="description" id="description" rows="3" class="form-control @error('description') is-invalid @enderror" placeholder="Brief summary of duties, trial phase focus, and role mission..." required>{{ old('description') }}</textarea>
+                <textarea name="description" id="description" rows="3" class="form-control @error('description') is-invalid @enderror" required>{{ old('description') }}</textarea>
               </div>
 
               <div class="form-group mb-0">
                 <label for="requirements" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                   Key Qualifications &amp; Responsibilities (Optional)
                 </label>
-                <textarea name="requirements" id="requirements" rows="5" class="form-control" placeholder="Detailed bullet points, required certifications (GCP, SOCRA), degree requirements...">{{ old('requirements') }}</textarea>
+                <textarea name="requirements" id="requirements" rows="5" class="form-control">{{ old('requirements') }}</textarea>
               </div>
 
             </div>
@@ -127,14 +127,14 @@
                 <label for="apply_email" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                   Apply Email
                 </label>
-                <input type="email" name="apply_email" id="apply_email" class="form-control" placeholder="Defaults to {{ setting('careers_email', setting('contact_email', 'info@trevanta.com')) }}" value="{{ old('apply_email') }}">
+                <input type="email" name="apply_email" id="apply_email" class="form-control" value="{{ old('apply_email') }}">
               </div>
 
               <div class="form-group mb-3">
                 <label for="apply_url" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                   External Application Link (Optional)
                 </label>
-                <input type="url" name="apply_url" id="apply_url" class="form-control" placeholder="https://..." value="{{ old('apply_url') }}">
+                <input type="url" name="apply_url" id="apply_url" class="form-control" value="{{ old('apply_url') }}">
               </div>
 
               <div class="form-group mb-3">

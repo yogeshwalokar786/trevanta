@@ -161,7 +161,7 @@
 
               <div class="form-group mb-3">
                 <label for="notes" class="font-weight-bold text-dark text-xs text-uppercase mb-1">Internal HR Notes</label>
-                <textarea name="notes" id="notes" rows="5" class="form-control text-sm" placeholder="Add confidential recruiter notes, interview scheduling feedback, or salary expectations...">{{ $application->notes }}</textarea>
+                <textarea name="notes" id="notes" rows="5" class="form-control text-sm">{{ $application->notes }}</textarea>
               </div>
 
               <button type="submit" class="btn btn-primary btn-block font-weight-bold py-2 shadow-sm">

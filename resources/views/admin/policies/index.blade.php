@@ -87,7 +87,7 @@
               <div class="input-group-prepend">
                 <span class="input-group-text bg-white border-right-0" style="border-radius: 8px 0 0 8px;"><i class="fas fa-search text-dark"></i></span>
               </div>
-              <input type="text" name="search" class="form-control border-left-0" placeholder="Search by title, slug, or content..." value="{{ request('search') }}" style="border-radius: 0 8px 8px 0;">
+              <input type="text" name="search" class="form-control border-left-0" value="{{ request('search') }}" style="border-radius: 0 8px 8px 0;">
             </div>
           </div>
 

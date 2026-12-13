@@ -52,7 +52,7 @@
               <div class="input-group-prepend">
                 <span class="input-group-text bg-white border-right-0"><i class="fas fa-search text-dark"></i></span>
               </div>
-              <input type="text" name="search" class="form-control border-left-0" placeholder="Search assets by filename..." value="{{ request('search') }}">
+              <input type="text" name="search" class="form-control border-left-0" value="{{ request('search') }}">
             </div>
           </div>
 

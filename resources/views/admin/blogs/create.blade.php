@@ -96,20 +96,20 @@
 
               <!-- Article Title -->
               <div class="form-group mb-2">
-                <input type="text" name="title" id="title" class="form-control form-control-lg font-weight-bold text-dark @error('title') is-invalid @enderror" placeholder="Enter article title here..." value="{{ old('title') }}" required autofocus style="font-size: 1.35rem; padding: 0.85rem 1rem;">
+                <input type="text" name="title" id="title" class="form-control form-control-lg font-weight-bold text-dark @error('title') is-invalid @enderror" value="{{ old('title') }}" required autofocus style="font-size: 1.35rem; padding: 0.85rem 1rem;">
                 @error('title') <div class="invalid-feedback">{{ $message }}</div> @enderror
               </div>
 
               <!-- Permalink / Slug -->
               <div class="d-flex align-items-center mb-4 text-xs text-dark pl-1">
                 <span>Permalink: <code>/blog/</code></span>
-                <input type="text" name="slug" id="slug" value="{{ old('slug') }}" placeholder="auto-generated-slug" style="border: none; background: transparent; color: #0f766e; font-weight: 600; padding: 2px 4px; font-size: 12px; width: auto; flex-grow: 1;">
+                <input type="text" name="slug" id="slug" value="{{ old('slug') }}" style="border: none; background: transparent; color: #0f766e; font-weight: 600; padding: 2px 4px; font-size: 12px; width: auto; flex-grow: 1;">
               </div>
 
               <!-- Summary / Excerpt -->
               <div class="form-group mb-4">
                 <label for="summary" class="font-weight-bold text-dark text-sm">Summary / Excerpt <span class="text-danger">*</span></label>
-                <textarea name="summary" id="summary" rows="2" class="form-control @error('summary') is-invalid @enderror" placeholder="Brief 1-3 sentence summary displayed on cards and search engines..." required>{{ old('summary') }}</textarea>
+                <textarea name="summary" id="summary" rows="2" class="form-control @error('summary') is-invalid @enderror" required>{{ old('summary') }}</textarea>
                 @error('summary') <div class="invalid-feedback">{{ $message }}</div> @enderror
               </div>
 
@@ -199,7 +199,7 @@
                         </button>
                       </div>
                     </div>
-                    <input type="text" name="meta_title" id="meta_title" class="form-control form-control-sm @error('meta_title') is-invalid @enderror" placeholder="e.g. Navigating ICH E6(R3) Modernization | Trevanta International" value="{{ old('meta_title') }}">
+                    <input type="text" name="meta_title" id="meta_title" class="form-control form-control-sm @error('meta_title') is-invalid @enderror" value="{{ old('meta_title') }}">
                     @error('meta_title') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -216,7 +216,7 @@
                         </button>
                       </div>
                     </div>
-                    <textarea name="meta_description" id="meta_description" rows="3" class="form-control form-control-sm @error('meta_description') is-invalid @enderror" placeholder="Concise summary for search engines (e.g. In-depth analysis of finalized ICH E6(R3) guidelines for clinical trial sponsors...)">{{ old('meta_description') }}</textarea>
+                    <textarea name="meta_description" id="meta_description" rows="3" class="form-control form-control-sm @error('meta_description') is-invalid @enderror">{{ old('meta_description') }}</textarea>
                     @error('meta_description') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -225,7 +225,7 @@
                     <label for="meta_keywords" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                       Focus Keywords
                     </label>
-                    <input type="text" name="meta_keywords" id="meta_keywords" class="form-control form-control-sm @error('meta_keywords') is-invalid @enderror" placeholder="e.g. clinical trials, oncology, pharmacovigilance, Phase III, ICH E6(R3)" value="{{ old('meta_keywords') }}">
+                    <input type="text" name="meta_keywords" id="meta_keywords" class="form-control form-control-sm @error('meta_keywords') is-invalid @enderror" value="{{ old('meta_keywords') }}">
                     @error('meta_keywords') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -239,7 +239,7 @@
                     <label for="og_title" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                       Social Share Title (Open Graph &amp; Twitter)
                     </label>
-                    <input type="text" name="og_title" id="og_title" class="form-control form-control-sm @error('og_title') is-invalid @enderror" placeholder="Leave empty to use SEO Meta Title" value="{{ old('og_title') }}">
+                    <input type="text" name="og_title" id="og_title" class="form-control form-control-sm @error('og_title') is-invalid @enderror" value="{{ old('og_title') }}">
                     @error('og_title') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -248,7 +248,7 @@
                     <label for="og_description" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                       Social Share Description
                     </label>
-                    <textarea name="og_description" id="og_description" rows="2" class="form-control form-control-sm @error('og_description') is-invalid @enderror" placeholder="Leave empty to use SEO Meta Description">{{ old('og_description') }}</textarea>
+                    <textarea name="og_description" id="og_description" rows="2" class="form-control form-control-sm @error('og_description') is-invalid @enderror">{{ old('og_description') }}</textarea>
                     @error('og_description') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -333,7 +333,7 @@
                       <label for="canonical_url" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                         Custom Canonical URL (Optional)
                       </label>
-                      <input type="text" name="canonical_url" id="canonical_url" class="form-control form-control-sm @error('canonical_url') is-invalid @enderror" placeholder="https://trevanta.bluebasetechnologies.com/blog/..." value="{{ old('canonical_url') }}">
+                      <input type="text" name="canonical_url" id="canonical_url" class="form-control form-control-sm @error('canonical_url') is-invalid @enderror" value="{{ old('canonical_url') }}">
                       @error('canonical_url') <div class="invalid-feedback">{{ $message }}</div> @enderror
                     </div>
 
@@ -446,12 +446,12 @@
             <div class="card-body p-4">
               <div class="form-group mb-3">
                 <label for="author_name" class="font-weight-bold text-dark text-xs text-uppercase">Author Name</label>
-                <input type="text" name="author_name" id="author_name" class="form-control" placeholder="e.g. Dr. Sarah Jenkins, MD" value="{{ old('author_name', auth()->user()->name ?? 'Dr. Sarah Jenkins, MD') }}">
+                <input type="text" name="author_name" id="author_name" class="form-control" value="{{ old('author_name', auth()->user()->name ?? 'Dr. Sarah Jenkins, MD') }}">
               </div>
 
               <div class="form-group mb-0">
                 <label for="author_title" class="font-weight-bold text-dark text-xs text-uppercase">Author Title</label>
-                <input type="text" name="author_title" id="author_title" class="form-control" placeholder="e.g. VP Global Clinical Operations" value="{{ old('author_title', 'VP Clinical Operations') }}">
+                <input type="text" name="author_title" id="author_title" class="form-control" value="{{ old('author_title', 'VP Clinical Operations') }}">
               </div>
             </div>
           </div>

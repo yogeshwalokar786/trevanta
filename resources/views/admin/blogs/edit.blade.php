@@ -203,7 +203,7 @@
                         </button>
                       </div>
                     </div>
-                    <input type="text" name="meta_title" id="meta_title" class="form-control form-control-sm @error('meta_title') is-invalid @enderror" placeholder="e.g. Navigating ICH E6(R3) Modernization | Trevanta International" value="{{ old('meta_title', $blog->meta_title) }}">
+                    <input type="text" name="meta_title" id="meta_title" class="form-control form-control-sm @error('meta_title') is-invalid @enderror" value="{{ old('meta_title', $blog->meta_title) }}">
                     @error('meta_title') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -220,7 +220,7 @@
                         </button>
                       </div>
                     </div>
-                    <textarea name="meta_description" id="meta_description" rows="3" class="form-control form-control-sm @error('meta_description') is-invalid @enderror" placeholder="Concise summary for search engines (e.g. In-depth analysis of finalized ICH E6(R3) guidelines for clinical trial sponsors...)">{{ old('meta_description', $blog->meta_description) }}</textarea>
+                    <textarea name="meta_description" id="meta_description" rows="3" class="form-control form-control-sm @error('meta_description') is-invalid @enderror">{{ old('meta_description', $blog->meta_description) }}</textarea>
                     @error('meta_description') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -229,7 +229,7 @@
                     <label for="meta_keywords" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                       Focus Keywords
                     </label>
-                    <input type="text" name="meta_keywords" id="meta_keywords" class="form-control form-control-sm @error('meta_keywords') is-invalid @enderror" placeholder="e.g. clinical trials, oncology, pharmacovigilance, Phase III, ICH E6(R3)" value="{{ old('meta_keywords', $blog->meta_keywords) }}">
+                    <input type="text" name="meta_keywords" id="meta_keywords" class="form-control form-control-sm @error('meta_keywords') is-invalid @enderror" value="{{ old('meta_keywords', $blog->meta_keywords) }}">
                     @error('meta_keywords') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -243,7 +243,7 @@
                     <label for="og_title" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                       Social Share Title (Open Graph &amp; Twitter)
                     </label>
-                    <input type="text" name="og_title" id="og_title" class="form-control form-control-sm @error('og_title') is-invalid @enderror" placeholder="Leave empty to use SEO Meta Title" value="{{ old('og_title', $blog->og_title) }}">
+                    <input type="text" name="og_title" id="og_title" class="form-control form-control-sm @error('og_title') is-invalid @enderror" value="{{ old('og_title', $blog->og_title) }}">
                     @error('og_title') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -252,7 +252,7 @@
                     <label for="og_description" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                       Social Share Description
                     </label>
-                    <textarea name="og_description" id="og_description" rows="2" class="form-control form-control-sm @error('og_description') is-invalid @enderror" placeholder="Leave empty to use SEO Meta Description">{{ old('og_description', $blog->og_description) }}</textarea>
+                    <textarea name="og_description" id="og_description" rows="2" class="form-control form-control-sm @error('og_description') is-invalid @enderror">{{ old('og_description', $blog->og_description) }}</textarea>
                     @error('og_description') <div class="invalid-feedback">{{ $message }}</div> @enderror
                   </div>
 
@@ -337,7 +337,7 @@
                       <label for="canonical_url" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                         Custom Canonical URL (Optional)
                       </label>
-                      <input type="text" name="canonical_url" id="canonical_url" class="form-control form-control-sm @error('canonical_url') is-invalid @enderror" placeholder="https://trevanta.bluebasetechnologies.com/blog/..." value="{{ old('canonical_url', $blog->canonical_url) }}">
+                      <input type="text" name="canonical_url" id="canonical_url" class="form-control form-control-sm @error('canonical_url') is-invalid @enderror" value="{{ old('canonical_url', $blog->canonical_url) }}">
                       @error('canonical_url') <div class="invalid-feedback">{{ $message }}</div> @enderror
                     </div>
 

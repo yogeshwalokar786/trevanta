@@ -290,11 +290,11 @@
         <div class="form-row-2">
           <div class="j-field">
             <label>Name *</label>
-            <input type="text" name="name" required placeholder="Dr. Jane Doe">
+            <input type="text" name="name" required>
           </div>
           <div class="j-field">
             <label>Corporate Email *</label>
-            <input type="email" name="email" required placeholder="jdoe@sponsor.com">
+            <input type="email" name="email" required>
           </div>
         </div>
         <div class="form-row-2">
@@ -330,7 +330,7 @@
         </div>
         <div class="j-field">
           <label>Brief Protocol Description</label>
-          <textarea name="description" rows="3" placeholder="Target sample size, timeline, and countries..."></textarea>
+          <textarea name="description" rows="3"></textarea>
         </div>
         <div style="margin-top: 1.25rem; text-align: right;">
           <button type="button" class="btn btn-jss-outline" onclick="closeRfpModal()" style="margin-right: 0.5rem;">Cancel</button>

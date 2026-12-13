@@ -287,7 +287,7 @@
                   Full Name <span style="color: #ef4444;">*</span>
                 </label>
                 <div style="position: relative;">
-                  <input type="text" name="name" id="app_name" class="form-control-modal" placeholder="e.g. Dr. Jane Smith" required>
+                  <input type="text" name="name" id="app_name" class="form-control-modal" required>
                 </div>
               </div>
 
@@ -296,7 +296,7 @@
                   Email Address <span style="color: #ef4444;">*</span>
                 </label>
                 <div style="position: relative;">
-                  <input type="email" name="email" id="app_email" class="form-control-modal" placeholder="jane.smith@example.com" required>
+                  <input type="email" name="email" id="app_email" class="form-control-modal" required>
                 </div>
               </div>
             </div>
@@ -306,14 +306,14 @@
                 <label for="app_phone" style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--navy); margin-bottom: 0.4rem; letter-spacing: 0.05em;">
                   Phone Number
                 </label>
-                <input type="tel" name="phone" id="app_phone" class="form-control-modal" placeholder="+1 (555) 000-0000">
+                <input type="tel" name="phone" id="app_phone" class="form-control-modal">
               </div>
 
               <div>
                 <label for="app_location" style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--navy); margin-bottom: 0.4rem; letter-spacing: 0.05em;">
                   Current Location / City
                 </label>
-                <input type="text" name="current_location" id="app_location" class="form-control-modal" placeholder="e.g. Montreal, QC or Mumbai, IN">
+                <input type="text" name="current_location" id="app_location" class="form-control-modal">
               </div>
             </div>
 
@@ -322,7 +322,7 @@
                 <label for="app_experience" style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--navy); margin-bottom: 0.4rem; letter-spacing: 0.05em;">
                   Relevant Experience
                 </label>
-                <input type="text" name="experience" id="app_experience" class="form-control-modal" placeholder="e.g. 4 Years in Phase II-III Trials">
+                <input type="text" name="experience" id="app_experience" class="form-control-modal">
               </div>
 
               <div>
@@ -338,7 +338,7 @@
               <label for="app_cover" style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--navy); margin-bottom: 0.4rem; letter-spacing: 0.05em;">
                 Cover Letter / Additional Note (Optional)
               </label>
-              <textarea name="cover_letter" id="app_cover" rows="3" class="form-control-modal" placeholder="Briefly introduce your qualifications, key study experience, and career goals..."></textarea>
+              <textarea name="cover_letter" id="app_cover" rows="3" class="form-control-modal"></textarea>
             </div>
           </div>
 

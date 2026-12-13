@@ -181,7 +181,7 @@
 
                 <!-- Keyword Search Input -->
                 <div class="input-group input-group-sm" style="width: 220px;">
-                  <input type="text" name="search" class="form-control" placeholder="Search enquiry..." value="{{ request('search') }}">
+                  <input type="text" name="search" class="form-control" value="{{ request('search') }}">
                   <div class="input-group-append">
                     <button class="btn btn-white" type="submit">
                       <i class="fas fa-search text-secondary"></i>

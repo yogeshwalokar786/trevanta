@@ -79,7 +79,7 @@
               <!-- Title -->
               <div class="form-group mb-3">
                 <label for="title" class="font-weight-bold text-dark text-sm">Policy Title <span class="text-danger">*</span></label>
-                <input type="text" name="title" id="title" class="form-control" placeholder="e.g., Privacy Statement, GCP Statement, Terms of Use" value="{{ old('title') }}" required autofocus onkeyup="autoGenerateSlug(this.value)">
+                <input type="text" name="title" id="title" class="form-control" value="{{ old('title') }}" required autofocus onkeyup="autoGenerateSlug(this.value)">
               </div>
 
               <!-- URL Slug -->
@@ -89,14 +89,14 @@
                   <div class="input-group-prepend">
                     <span class="input-group-text bg-light text-xs font-weight-bold text-dark" style="font-family: monospace;">{{ url('/policy') }}/</span>
                   </div>
-                  <input type="text" name="slug" id="slug" class="form-control" placeholder="privacy-statement" value="{{ old('slug') }}">
+                  <input type="text" name="slug" id="slug" class="form-control" value="{{ old('slug') }}">
                 </div>
               </div>
 
               <!-- Short Summary / Excerpt -->
               <div class="form-group mb-3">
                 <label for="summary" class="font-weight-bold text-dark text-sm">Executive Summary / Overview</label>
-                <textarea name="summary" id="summary" rows="3" class="form-control" placeholder="Brief 1-2 sentence overview displayed at the top of the policy page and in previews...">{{ old('summary') }}</textarea>
+                <textarea name="summary" id="summary" rows="3" class="form-control">{{ old('summary') }}</textarea>
               </div>
 
               <!-- Rich Text Content -->
@@ -122,7 +122,7 @@
                   <label for="meta_title" class="font-weight-bold text-dark text-sm mb-1">SEO Meta Title</label>
                   <span id="metaTitleCount" class="badge badge-light border text-xs text-dark">0 / 60</span>
                 </div>
-                <input type="text" name="meta_title" id="meta_title" class="form-control" placeholder="Defaults to: Policy Title | Trevanta International" value="{{ old('meta_title') }}" maxlength="70">
+                <input type="text" name="meta_title" id="meta_title" class="form-control" value="{{ old('meta_title') }}" maxlength="70">
               </div>
 
               <!-- Meta Description -->
@@ -131,7 +131,7 @@
                   <label for="meta_description" class="font-weight-bold text-dark text-sm mb-1">SEO Meta Description</label>
                   <span id="metaDescCount" class="badge badge-light border text-xs text-dark">0 / 160</span>
                 </div>
-                <textarea name="meta_description" id="meta_description" rows="2" class="form-control" placeholder="Search engine snippet describing this compliance policy..." maxlength="200">{{ old('meta_description') }}</textarea>
+                <textarea name="meta_description" id="meta_description" rows="2" class="form-control" maxlength="200">{{ old('meta_description') }}</textarea>
               </div>
 
               <!-- Google SERP Live Preview -->
@@ -176,7 +176,7 @@
               <!-- Effective / Last Revised Date -->
               <div class="form-group mb-3">
                 <label for="effective_date" class="font-weight-bold text-dark text-xs text-uppercase mb-1">Effective / Revised Date</label>
-                <input type="text" name="effective_date" id="effective_date" class="form-control" placeholder="e.g., January 1, 2026" value="{{ old('effective_date', date('F d, Y')) }}">
+                <input type="text" name="effective_date" id="effective_date" class="form-control" value="{{ old('effective_date', date('F d, Y')) }}">
               </div>
 
               <!-- Display Sort Order -->

@@ -54,7 +54,7 @@
               Current Password <span class="text-danger">*</span>
             </label>
             <div class="input-group">
-              <input type="password" name="current_password" id="current_password" class="form-control @error('current_password') is-invalid @enderror" placeholder="Enter current admin password" required autocomplete="current-password">
+              <input type="password" name="current_password" id="current_password" class="form-control @error('current_password') is-invalid @enderror" required autocomplete="current-password">
               <div class="input-group-append">
                 <button class="btn btn-outline-secondary" type="button" onclick="togglePasswordVisibility('current_password', 'icon_current_pw')">
                   <i class="fas fa-eye text-dark" id="icon_current_pw"></i>
@@ -71,7 +71,7 @@
               New Password <span class="text-danger">*</span>
             </label>
             <div class="input-group">
-              <input type="password" name="password" id="password" class="form-control @error('password') is-invalid @enderror" placeholder="At least 8 characters" required autocomplete="new-password">
+              <input type="password" name="password" id="password" class="form-control @error('password') is-invalid @enderror" required autocomplete="new-password">
               <div class="input-group-append">
                 <button class="btn btn-outline-secondary" type="button" onclick="togglePasswordVisibility('password', 'icon_new_pw')">
                   <i class="fas fa-eye text-dark" id="icon_new_pw"></i>
@@ -86,7 +86,7 @@
               Confirm New Password <span class="text-danger">*</span>
             </label>
             <div class="input-group">
-              <input type="password" name="password_confirmation" id="password_confirmation" class="form-control" placeholder="Re-type new password" required autocomplete="new-password">
+              <input type="password" name="password_confirmation" id="password_confirmation" class="form-control" required autocomplete="new-password">
               <div class="input-group-append">
                 <button class="btn btn-outline-secondary" type="button" onclick="togglePasswordVisibility('password_confirmation', 'icon_confirm_pw')">
                   <i class="fas fa-eye text-dark" id="icon_confirm_pw"></i>
