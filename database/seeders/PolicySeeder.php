@@ -35,7 +35,7 @@ class PolicySeeder extends Seeder
 <p>We process personal data solely based on legitimate commercial interest, performance of clinical services contracts, compliance with international regulatory recordkeeping obligations (e.g., 25-year clinical trial master file archiving mandates), or explicit consent provided by the data subject.</p>
 
 <h3>5. Data Subject Rights & Contact</h3>
-<p>You maintain the right to access, rectify, restrict processing of, or request erasure of your non-regulatory personal data. For privacy inquiries or to exercise your statutory rights, please contact our Data Protection Officer at <a href="mailto:privacy@trevanta.com">privacy@trevanta.com</a> or write to: <em>Data Protection Office, Trevanta International Inc., 4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada</em>.</p>',
+<p>You maintain the right to access, rectify, restrict processing of, or request erasure of your non-regulatory personal data. For privacy inquiries or to exercise your statutory rights, please contact our Data Protection Officer at <a href="mailto:privacy@trevanta.com">privacy@trevanta.com</a> or write to: <em>Data Protection Office, Trevanta International Inc., 8 Sophomore, New York, USA</em>.</p>',
                 'effective_date' => 'January 1, 2026',
                 'is_active' => true,
                 'order' => 1,
@@ -99,7 +99,7 @@ class PolicySeeder extends Seeder
 <ul>
   <li><strong>Ethics & Compliance Hotline:</strong> Available 24 hours a day, 7 days a week with multi-language operator support.</li>
   <li><strong>Direct Compliance Email:</strong> <a href="mailto:compliance@trevanta.com">compliance@trevanta.com</a></li>
-  <li><strong>Postal Communication:</strong> <em>Chief Compliance Officer, Confidential Whistleblower Intake, Trevanta International, 4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada</em>.</li>
+  <li><strong>Postal Communication:</strong> <em>Chief Compliance Officer, Confidential Whistleblower Intake, Trevanta International, 8 Sophomore, New York, USA</em>.</li>
 </ul>
 
 <h3>3. Absolute Protection Against Retaliation</h3>

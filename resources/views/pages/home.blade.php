@@ -39,15 +39,15 @@
     'description' => setting('home_meta_description', 'A globally recognized Clinical Research Organization delivering multi-national trial management.'),
     'address' => [
       '@type' => 'PostalAddress',
-      'streetAddress' => setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada')
+      'streetAddress' => setting('address_usa', '8 Sophomore, New York, USA')
     ],
     'contactPoint' => [
       [
         '@type' => 'ContactPoint',
-        'telephone' => setting('phone_na', '+1-514-934-0805'),
+        'telephone' => setting('phone_usa', '+1-631-672-0856'),
         'contactType' => 'customer service',
         'email' => setting('contact_email', 'info@trevanta.com'),
-        'areaServed' => ['CA', 'US', 'Global']
+        'areaServed' => ['US', 'IN', 'Global']
       ]
     ],
     'sameAs' => array_values(array_filter([
@@ -868,14 +868,19 @@
               </ul>
             </div>
             <div class="contact-card-footer">
-              <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}">
-                <span>{{ setting('phone_na', '+1 (514) 934-0805') }}</span>
+              <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_usa', '+1 (631) 672-0856')) }}">
+                <span>{{ setting('phone_usa', '+1 (631) 672-0856') }} (USA)</span>
                 <span class="contact-card-arrow">&rarr;</span>
               </a>
+              <div style="margin-top: 0.45rem; font-size: 0.85rem;">
+                <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_india', '7219002090')) }}" style="font-size: 0.85rem;">
+                  <span>{{ setting('phone_india', '7219002090') }} (India)</span>
+                </a>
+              </div>
             </div>
           </div>
 
-          <!-- CARD 3: GLOBAL HEADQUARTERS -->
+          <!-- CARD 3: GLOBAL OFFICES -->
           <div class="contact-info-card">
             <div>
               <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
@@ -883,10 +888,10 @@
                   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
                 </div>
                 <span class="contact-card-pill navy">
-                  Montreal, QC Canada
+                  USA &amp; India
                 </span>
               </div>
-              <h3 class="contact-card-title">Global Headquarters</h3>
+              <h3 class="contact-card-title">Global Offices</h3>
               <p class="contact-card-desc">
                 Executive clinical management, regulatory dossier compilation hub, and data sciences centre.
               </p>
@@ -902,8 +907,11 @@
               </ul>
             </div>
             <div class="contact-card-footer">
-              <span style="font-size: 0.95rem; font-weight: 600; color: #334155; line-height: 1.5; display: block;">
-                {{ setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada') }}
+              <span style="font-size: 0.88rem; font-weight: 600; color: #334155; line-height: 1.5; display: block; margin-bottom: 0.4rem;">
+                <strong>USA:</strong> {{ setting('address_usa', '8 Sophomore, New York, USA') }}
+              </span>
+              <span style="font-size: 0.88rem; font-weight: 600; color: #334155; line-height: 1.5; display: block;">
+                <strong>India:</strong> {{ setting('address_india', 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015') }}
               </span>
             </div>
           </div>

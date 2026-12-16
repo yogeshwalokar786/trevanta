@@ -16,10 +16,10 @@ return new class extends Migration
                 ['key' => 'contact_email',   'value' => 'info@trevanta.com', 'group' => 'contact', 'type' => 'email', 'label' => 'Primary General Inquiry Email'],
                 ['key' => 'rfp_email',       'value' => 'info@trevanta.com', 'group' => 'contact', 'type' => 'email', 'label' => 'Study RFP / Proposals Email'],
                 ['key' => 'safety_email',    'value' => 'safety@trevanta.com', 'group' => 'contact', 'type' => 'email', 'label' => '24/7 Safety & Pharmacovigilance Email'],
-                ['key' => 'phone_na',        'value' => '+1 (514) 934-0805', 'group' => 'contact', 'type' => 'text', 'label' => 'Corporate HQ Hotline'],
+                ['key' => 'phone_na',        'value' => '+1 (631) 672-0856', 'group' => 'contact', 'type' => 'text', 'label' => 'Corporate USA Hotline'],
                 ['key' => 'phone_safety',    'value' => '+1 (800) 577-7233', 'group' => 'contact', 'type' => 'text', 'label' => '24/7 SAE & Safety Reporting Hotline'],
                 ['key' => 'operating_hours', 'value' => 'Mon–Fri, 8:30 AM – 6:00 PM EST', 'group' => 'contact', 'type' => 'text', 'label' => 'Corporate Operating Hours'],
-                ['key' => 'address_hq',      'value' => '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'Corporate Global HQ (Montreal, Canada)'],
+                ['key' => 'address_hq',      'value' => '8 Sophomore, New York, USA', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'USA Corporate Office'],
 
                 // USA Regional Office
                 ['key' => 'phone_usa',       'value' => '+1 (631) 672-0856', 'group' => 'contact', 'type' => 'text', 'label' => 'USA Phone Number'],

@@ -129,8 +129,12 @@
                 </a>
               </div>
               <div>
-                <strong style="color: var(--jss-navy, #1e293b);">Headquarters:</strong><br>
-                <span style="color: var(--text-muted, #64748b);">{{ setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada') }}</span>
+                <strong style="color: var(--jss-navy, #1e293b);">USA Office:</strong><br>
+                <span style="color: var(--text-muted, #64748b);">{{ setting('address_usa', '8 Sophomore, New York, USA') }}</span>
+              </div>
+              <div>
+                <strong style="color: var(--jss-navy, #1e293b);">India Office:</strong><br>
+                <span style="color: var(--text-muted, #64748b);">{{ setting('address_india', 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015') }}</span>
               </div>
             </div>
             <a href="{{ route('contact') }}" class="btn btn-jss-orange" style="margin-top: 1.25rem; width: 100%; justify-content: center; font-size: 0.875rem; text-decoration: none;">

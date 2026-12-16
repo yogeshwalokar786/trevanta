@@ -258,29 +258,15 @@
                 </div>
               </div>
 
-              <h6 class="font-weight-bold text-primary mb-3 text-sm"><i class="fas fa-headset mr-1"></i> Corporate Hotlines &amp; Operating Hours</h6>
+              <h6 class="font-weight-bold text-primary mb-3 text-sm"><i class="fas fa-headset mr-1"></i> Safety Hotline &amp; Operating Hours</h6>
               <div class="row mb-4">
-                <div class="col-md-4 mb-3">
-                  <label for="phone_na" class="font-weight-bold text-dark text-xs text-uppercase mb-1">Corporate Hotline / Phone (HQ)</label>
-                  <input type="text" name="phone_na" id="phone_na" class="form-control" value="{{ $settings['phone_na'] ?? '+1 (514) 934-0805' }}">
-                </div>
-                <div class="col-md-4 mb-3">
+                <div class="col-md-6 mb-3">
                   <label for="phone_safety" class="font-weight-bold text-dark text-xs text-uppercase mb-1">24/7 Safety Emergency Hotline</label>
                   <input type="text" name="phone_safety" id="phone_safety" class="form-control" value="{{ $settings['phone_safety'] ?? '+1 (800) 577-7233' }}">
                 </div>
-                <div class="col-md-4 mb-3">
+                <div class="col-md-6 mb-3">
                   <label for="operating_hours" class="font-weight-bold text-dark text-xs text-uppercase mb-1">Corporate Operating Hours</label>
                   <input type="text" name="operating_hours" id="operating_hours" class="form-control" value="{{ $settings['operating_hours'] ?? 'Mon–Fri, 8:30 AM – 6:00 PM EST' }}">
-                </div>
-              </div>
-
-              <h6 class="font-weight-bold text-primary mb-3 text-sm"><i class="fas fa-map-marker-alt mr-1"></i> Corporate Headquarters Address</h6>
-              <div class="row mb-4">
-                <div class="col-md-12 mb-0">
-                  <label for="address_hq" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
-                    Corporate Global HQ (Montreal, Canada)
-                  </label>
-                  <textarea name="address_hq" id="address_hq" rows="2" class="form-control">{{ $settings['address_hq'] ?? '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada' }}</textarea>
                 </div>
               </div>
 

@@ -73,9 +73,10 @@
     </ul>
 
     <div class="drawer-foot">
-      <span class="drawer-hotlines-title">Corporate Hotline</span>
+      <span class="drawer-hotlines-title">Corporate Hotlines</span>
       <div class="drawer-hotlines-list">
-        <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}"><span class="reg-pill orange">HQ</span> {{ setting('phone_na', '+1 (514) 934-0805') }}</a>
+        <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_usa', '+1 (631) 672-0856')) }}"><span class="reg-pill orange">USA</span> {{ setting('phone_usa', '+1 (631) 672-0856') }}</a>
+        <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_india', '7219002090')) }}"><span class="reg-pill orange">IND</span> {{ setting('phone_india', '7219002090') }}</a>
       </div>
       <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}" class="drawer-email-link">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -102,9 +103,9 @@
         <!-- TOP ACTIONS: CONTACT HOTLINES + EMAIL + LANG + RFP BUTTON + HAMBURGER -->
         <div class="header-top-actions">
           <div class="header-contact-items">
-            <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}" class="top-contact-pill" title="Montreal Global HQ Hotline">
+            <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_usa', '+1 (631) 672-0856')) }}" class="top-contact-pill" title="USA Corporate Hotline">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span>{{ setting('phone_na', '+1 (514) 934-0805') }}</span>
+              <span>{{ setting('phone_usa', '+1 (631) 672-0856') }}</span>
             </a>
             <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}" class="top-contact-pill" title="Inquire via Corporate Email">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -161,10 +162,10 @@
           {{ setting('footer_about', 'A globally recognized Clinical Research Organization delivering multi-national trial management, high-volume patient recruitment, and comprehensive pharmacovigilance across international regulatory authorities.') }}
         </p>
         <p class="f-contact-info">
-          <strong>Corporate HQ:</strong> {{ setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada') }}<br>
           <strong>USA Office:</strong> {{ setting('address_usa', '8 Sophomore, New York, USA') }}<br>
           <strong>India Office:</strong> {{ setting('address_india', 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015') }}<br>
-          <strong>Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}">{{ setting('phone_na', '+1 (514) 934-0805') }}</a><br>
+          <strong>USA Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_usa', '+1 (631) 672-0856')) }}">{{ setting('phone_usa', '+1 (631) 672-0856') }}</a><br>
+          <strong>India Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_india', '7219002090')) }}">{{ setting('phone_india', '7219002090') }}</a><br>
           <strong>Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a><br>
           <strong>Safety &amp; ICSR:</strong> <a href="mailto:{{ setting('safety_email', 'safety@trevanta.com') }}">{{ setting('safety_email', 'safety@trevanta.com') }}</a>
         </p>
