@@ -155,9 +155,14 @@
   <footer class="jss-footer">
     <div class="site-container footer-grid">
       <div class="f-brand">
-        <a href="{{ route('home') }}" class="jss-logo" aria-label="{{ setting('site_name', 'Trevanta International') }}" style="margin-bottom: 1.25rem;">
+        <a href="{{ route('home') }}" class="jss-logo" aria-label="{{ setting('site_name', 'Trevanta International') }}" style="margin-bottom: 0.85rem;">
           <img src="{{ asset(setting('site_logo_white', 'images/logo-white.png')) }}" alt="{{ setting('site_name', 'Trevanta International') }}" class="logo-img footer-logo">
         </a>
+        @if($siteTagline = setting('site_tagline', 'Global Reach, Regional Agility, Patient-Centric Clinical Research'))
+          <div style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--jss-orange); margin-bottom: 0.9rem; line-height: 1.45;">
+            {{ $siteTagline }}
+          </div>
+        @endif
         <p class="f-about">
           {{ setting('footer_about', 'A globally recognized Clinical Research Organization delivering multi-national trial management, high-volume patient recruitment, and comprehensive pharmacovigilance across international regulatory authorities.') }}
         </p>
@@ -263,7 +268,11 @@
 
     <div class="footer-legal">
       <div class="site-container legal-flex">
-        <p>{{ setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Inc. All rights reserved.') }}</p>
+        <p>
+          {{ setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Private Limited. All rights reserved.') }}
+          <span style="margin: 0 0.45rem; opacity: 0.5;">|</span>
+          Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: var(--jss-orange); font-weight: 600;">Bluebase Technologies</a>
+        </p>
         <div class="legal-menu">
           <a href="{{ route('policy.show', 'privacy-statement') }}">Privacy Statement</a>
           <a href="{{ route('policy.show', 'terms-of-use') }}">Terms of Use</a>
