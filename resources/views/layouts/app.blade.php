@@ -162,12 +162,8 @@
         </p>
         <p class="f-contact-info">
           <strong>Corporate HQ:</strong> {{ setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada') }}<br>
-          @if(trim(setting('address_usa', '')))
-            <strong>USA Office:</strong> {{ setting('address_usa') }}<br>
-          @endif
-          @if(trim(setting('address_india', '')))
-            <strong>India Office:</strong> {{ setting('address_india') }}<br>
-          @endif
+          <strong>USA Office:</strong> {{ setting('address_usa', '8 Sophomore, New York, USA') }}<br>
+          <strong>India Office:</strong> {{ setting('address_india', 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015') }}<br>
           <strong>Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}">{{ setting('phone_na', '+1 (514) 934-0805') }}</a><br>
           <strong>Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a><br>
           <strong>Safety &amp; ICSR:</strong> <a href="mailto:{{ setting('safety_email', 'safety@trevanta.com') }}">{{ setting('safety_email', 'safety@trevanta.com') }}</a>

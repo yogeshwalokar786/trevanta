@@ -290,15 +290,15 @@
               <div class="row mb-4">
                 <div class="col-md-6 mb-3">
                   <label for="phone_usa" class="font-weight-bold text-dark text-xs text-uppercase mb-1">USA Phone Number</label>
-                  <input type="text" name="phone_usa" id="phone_usa" class="form-control" value="{{ $settings['phone_usa'] ?? '' }}">
+                  <input type="text" name="phone_usa" id="phone_usa" class="form-control" value="{{ $settings['phone_usa'] ?? '+1 (631) 672-0856' }}">
                 </div>
                 <div class="col-md-6 mb-3">
                   <label for="usa_email" class="font-weight-bold text-dark text-xs text-uppercase mb-1">USA Office Email</label>
-                  <input type="email" name="usa_email" id="usa_email" class="form-control" value="{{ $settings['usa_email'] ?? '' }}">
+                  <input type="email" name="usa_email" id="usa_email" class="form-control" value="{{ $settings['usa_email'] ?? 'info@trevanta.com' }}">
                 </div>
                 <div class="col-md-12 mb-0">
                   <label for="address_usa" class="font-weight-bold text-dark text-xs text-uppercase mb-1">USA Office Address</label>
-                  <textarea name="address_usa" id="address_usa" rows="2" class="form-control">{{ $settings['address_usa'] ?? '' }}</textarea>
+                  <textarea name="address_usa" id="address_usa" rows="2" class="form-control">{{ $settings['address_usa'] ?? '8 Sophomore, New York, USA' }}</textarea>
                 </div>
               </div>
 
@@ -308,15 +308,15 @@
               <div class="row">
                 <div class="col-md-6 mb-3">
                   <label for="phone_india" class="font-weight-bold text-dark text-xs text-uppercase mb-1">India Phone Number</label>
-                  <input type="text" name="phone_india" id="phone_india" class="form-control" value="{{ $settings['phone_india'] ?? '' }}">
+                  <input type="text" name="phone_india" id="phone_india" class="form-control" value="{{ $settings['phone_india'] ?? '7219002090' }}">
                 </div>
                 <div class="col-md-6 mb-3">
                   <label for="india_email" class="font-weight-bold text-dark text-xs text-uppercase mb-1">India Office Email</label>
-                  <input type="email" name="india_email" id="india_email" class="form-control" value="{{ $settings['india_email'] ?? '' }}">
+                  <input type="email" name="india_email" id="india_email" class="form-control" value="{{ $settings['india_email'] ?? 'info@trevanta.com' }}">
                 </div>
                 <div class="col-md-12 mb-0">
                   <label for="address_india" class="font-weight-bold text-dark text-xs text-uppercase mb-1">India Office Address</label>
-                  <textarea name="address_india" id="address_india" rows="2" class="form-control">{{ $settings['address_india'] ?? '' }}</textarea>
+                  <textarea name="address_india" id="address_india" rows="2" class="form-control">{{ $settings['address_india'] ?? 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015' }}</textarea>
                 </div>
               </div>
 

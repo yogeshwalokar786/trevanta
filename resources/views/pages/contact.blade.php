@@ -247,8 +247,8 @@
 
           <!-- 2. USA OFFICE -->
           @php
-            $usaAddress = trim(setting('address_usa', ''));
-            $usaPhone   = trim(setting('phone_usa', ''));
+            $usaAddress = trim(setting('address_usa', '8 Sophomore, New York, USA'));
+            $usaPhone   = trim(setting('phone_usa', '+1 (631) 672-0856'));
             $usaEmail   = trim(setting('usa_email', '')) ?: setting('contact_email', 'info@trevanta.com');
           @endphp
           <div class="regional-office-card">
@@ -278,8 +278,8 @@
 
           <!-- 3. INDIA OFFICE -->
           @php
-            $indiaAddress = trim(setting('address_india', ''));
-            $indiaPhone   = trim(setting('phone_india', ''));
+            $indiaAddress = trim(setting('address_india', 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015'));
+            $indiaPhone   = trim(setting('phone_india', '7219002090'));
             $indiaEmail   = trim(setting('india_email', '')) ?: setting('contact_email', 'info@trevanta.com');
           @endphp
           <div class="regional-office-card">

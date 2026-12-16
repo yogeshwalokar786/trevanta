@@ -22,22 +22,28 @@ return new class extends Migration
                 ['key' => 'address_hq',      'value' => '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'Corporate Global HQ (Montreal, Canada)'],
 
                 // USA Regional Office
-                ['key' => 'phone_usa',       'value' => '', 'group' => 'contact', 'type' => 'text', 'label' => 'USA Phone Number'],
-                ['key' => 'usa_email',       'value' => '', 'group' => 'contact', 'type' => 'email', 'label' => 'USA Office Email'],
-                ['key' => 'address_usa',     'value' => '', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'USA Office Address'],
+                ['key' => 'phone_usa',       'value' => '+1 (631) 672-0856', 'group' => 'contact', 'type' => 'text', 'label' => 'USA Phone Number'],
+                ['key' => 'usa_email',       'value' => 'info@trevanta.com', 'group' => 'contact', 'type' => 'email', 'label' => 'USA Office Email'],
+                ['key' => 'address_usa',     'value' => '8 Sophomore, New York, USA', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'USA Office Address'],
 
                 // India Regional Office
-                ['key' => 'phone_india',     'value' => '', 'group' => 'contact', 'type' => 'text', 'label' => 'India Phone Number'],
-                ['key' => 'india_email',     'value' => '', 'group' => 'contact', 'type' => 'email', 'label' => 'India Office Email'],
-                ['key' => 'address_india',   'value' => '', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'India Office Address'],
+                ['key' => 'phone_india',     'value' => '7219002090', 'group' => 'contact', 'type' => 'text', 'label' => 'India Phone Number'],
+                ['key' => 'india_email',     'value' => 'info@trevanta.com', 'group' => 'contact', 'type' => 'email', 'label' => 'India Office Email'],
+                ['key' => 'address_india',   'value' => 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015', 'group' => 'addresses', 'type' => 'textarea', 'label' => 'India Office Address'],
             ];
 
             foreach ($contactSettings as $item) {
-                if (!DB::table('settings')->where('key', $item['key'])->exists()) {
+                $existing = DB::table('settings')->where('key', $item['key'])->first();
+                if (!$existing) {
                     DB::table('settings')->insert(array_merge($item, [
                         'created_at' => now(),
                         'updated_at' => now(),
                     ]));
+                } elseif (empty(trim((string) $existing->value)) && !empty($item['value'])) {
+                    DB::table('settings')->where('key', $item['key'])->update([
+                        'value'      => $item['value'],
+                        'updated_at' => now(),
+                    ]);
                 }
             }
         }
