@@ -720,7 +720,7 @@
 
               <div class="form-group mb-0">
                 <label for="footer_copyright" class="font-weight-bold text-dark text-xs text-uppercase mb-1">Footer Copyright Notice</label>
-                <input type="text" name="footer_copyright" id="footer_copyright" class="form-control" value="{{ $settings['footer_copyright'] ?? '© 2026 Trevanta International Inc. All rights reserved. Compliant with 21 CFR Part 11, ICH-GCP, and GDPR.' }}">
+                <input type="text" name="footer_copyright" id="footer_copyright" class="form-control" value="{{ str_replace('Compliant with 21 CFR Part 11, ICH-GCP, and GDPR.', '', $settings['footer_copyright'] ?? '© 2026 Trevanta International Private Limited. All rights reserved.') }}">
               </div>
 
             </div>

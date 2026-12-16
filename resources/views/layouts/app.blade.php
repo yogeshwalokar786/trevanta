@@ -268,8 +268,11 @@
 
     <div class="footer-legal">
       <div class="site-container legal-flex">
+        @php
+          $footerCopyright = trim(str_replace('Compliant with 21 CFR Part 11, ICH-GCP, and GDPR.', '', setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Private Limited. All rights reserved.')));
+        @endphp
         <p>
-          {{ setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Private Limited. All rights reserved.') }}
+          {{ $footerCopyright }}
           <span style="margin: 0 0.45rem; opacity: 0.5;">|</span>
           Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: var(--jss-orange); font-weight: 600;">Bluebase Technologies</a>
         </p>

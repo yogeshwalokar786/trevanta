@@ -46,6 +46,15 @@ return new class extends Migration
                     ]);
                 }
             }
+
+            // Clean old compliance clause from footer_copyright if present
+            $copyrightRow = DB::table('settings')->where('key', 'footer_copyright')->first();
+            if ($copyrightRow && str_contains((string) $copyrightRow->value, 'Compliant with 21 CFR Part 11, ICH-GCP, and GDPR.')) {
+                DB::table('settings')->where('key', 'footer_copyright')->update([
+                    'value'      => trim(str_replace('Compliant with 21 CFR Part 11, ICH-GCP, and GDPR.', '', (string) $copyrightRow->value)),
+                    'updated_at' => now(),
+                ]);
+            }
         }
     }
 
