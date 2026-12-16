@@ -213,6 +213,103 @@
 
       </div>
 
+      <!-- REGIONAL OFFICES SECTION (GLOBAL HQ, USA & INDIA) -->
+      <section class="regional-offices-section" aria-label="Global and Regional Offices">
+        <div style="margin-bottom: 2.25rem;">
+          <span class="eyebrow-jss">GLOBAL PRESENCE</span>
+          <h2 style="font-size: 2rem; margin: 0.25rem 0 0.5rem 0;">Regional Clinical Operations Offices</h2>
+          <p style="max-width: 680px; margin: 0; text-align: justify;">Connect directly with our North American and Asia-Pacific clinical hubs for local site feasibility, regulatory submissions, and sponsor coordination.</p>
+        </div>
+
+        <div class="regional-offices-grid">
+
+          <!-- 1. CANADA GLOBAL HQ -->
+          <div class="regional-office-card">
+            <div>
+              <span class="regional-office-badge">Global HQ &bull; Canada</span>
+              <h3>Montreal Headquarters</h3>
+              <div class="regional-office-meta">
+                <div class="regional-office-row">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>{{ setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada') }}</span>
+                </div>
+                <div class="regional-office-row">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}">{{ setting('phone_na', '+1 (514) 934-0805') }}</a>
+                </div>
+                <div class="regional-office-row">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. USA OFFICE -->
+          @php
+            $usaAddress = trim(setting('address_usa', ''));
+            $usaPhone   = trim(setting('phone_usa', ''));
+            $usaEmail   = trim(setting('usa_email', '')) ?: setting('contact_email', 'info@trevanta.com');
+          @endphp
+          <div class="regional-office-card">
+            <div>
+              <span class="regional-office-badge">North America &bull; USA</span>
+              <h3>United States Office</h3>
+              <div class="regional-office-meta">
+                @if($usaAddress)
+                  <div class="regional-office-row">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>{{ $usaAddress }}</span>
+                  </div>
+                @endif
+                @if($usaPhone)
+                  <div class="regional-office-row">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <a href="tel:{{ preg_replace('/[^0-9+]/', '', $usaPhone) }}">{{ $usaPhone }}</a>
+                  </div>
+                @endif
+                <div class="regional-office-row">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <a href="mailto:{{ $usaEmail }}">{{ $usaEmail }}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. INDIA OFFICE -->
+          @php
+            $indiaAddress = trim(setting('address_india', ''));
+            $indiaPhone   = trim(setting('phone_india', ''));
+            $indiaEmail   = trim(setting('india_email', '')) ?: setting('contact_email', 'info@trevanta.com');
+          @endphp
+          <div class="regional-office-card">
+            <div>
+              <span class="regional-office-badge">Asia-Pacific &bull; India</span>
+              <h3>India Office</h3>
+              <div class="regional-office-meta">
+                @if($indiaAddress)
+                  <div class="regional-office-row">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>{{ $indiaAddress }}</span>
+                  </div>
+                @endif
+                @if($indiaPhone)
+                  <div class="regional-office-row">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <a href="tel:{{ preg_replace('/[^0-9+]/', '', $indiaPhone) }}">{{ $indiaPhone }}</a>
+                  </div>
+                @endif
+                <div class="regional-office-row">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <a href="mailto:{{ $indiaEmail }}">{{ $indiaEmail }}</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
     </div>
   </main>
 @endsection

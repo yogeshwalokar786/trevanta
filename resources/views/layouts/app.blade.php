@@ -154,21 +154,23 @@
   <footer class="jss-footer">
     <div class="site-container footer-grid">
       <div class="f-brand">
-        <a href="{{ route('home') }}" class="jss-logo" aria-label="{{ setting('site_name', 'Trevanta International') }}" style="margin-bottom: 0.85rem;">
+        <a href="{{ route('home') }}" class="jss-logo" aria-label="{{ setting('site_name', 'Trevanta International') }}" style="margin-bottom: 1.25rem;">
           <img src="{{ asset(setting('site_logo_white', 'images/logo-white.png')) }}" alt="{{ setting('site_name', 'Trevanta International') }}" class="logo-img footer-logo">
         </a>
-        @if($siteTagline = setting('site_tagline', 'Global Reach, Regional Agility, Patient-Centric Clinical Research'))
-          <div style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; color: var(--jss-orange); margin-bottom: 0.9rem; line-height: 1.45;">
-            {{ $siteTagline }}
-          </div>
-        @endif
         <p class="f-about">
           {{ setting('footer_about', 'A globally recognized Clinical Research Organization delivering multi-national trial management, high-volume patient recruitment, and comprehensive pharmacovigilance across international regulatory authorities.') }}
         </p>
         <p class="f-contact-info">
           <strong>Corporate HQ:</strong> {{ setting('address_hq', '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada') }}<br>
+          @if(trim(setting('address_usa', '')))
+            <strong>USA Office:</strong> {{ setting('address_usa') }}<br>
+          @endif
+          @if(trim(setting('address_india', '')))
+            <strong>India Office:</strong> {{ setting('address_india') }}<br>
+          @endif
           <strong>Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_na', '+1 (514) 934-0805')) }}">{{ setting('phone_na', '+1 (514) 934-0805') }}</a><br>
-          <strong>Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a>
+          <strong>Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a><br>
+          <strong>Safety &amp; ICSR:</strong> <a href="mailto:{{ setting('safety_email', 'safety@trevanta.com') }}">{{ setting('safety_email', 'safety@trevanta.com') }}</a>
         </p>
 
         @php
@@ -267,11 +269,7 @@
 
     <div class="footer-legal">
       <div class="site-container legal-flex">
-        <p>
-          {{ setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Private Limited. All rights reserved.') }}
-          <span style="margin: 0 0.45rem; opacity: 0.5;">|</span>
-          Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: var(--jss-orange); font-weight: 600;">Bluebase Technologies</a>
-        </p>
+        <p>{{ setting('footer_copyright', '© ' . date('Y') . ' Trevanta International Inc. All rights reserved.') }}</p>
         <div class="legal-menu">
           <a href="{{ route('policy.show', 'privacy-statement') }}">Privacy Statement</a>
           <a href="{{ route('policy.show', 'terms-of-use') }}">Terms of Use</a>

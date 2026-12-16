@@ -835,6 +835,9 @@
                 <span>{{ setting('contact_email', 'info@trevanta.com') }}</span>
                 <span class="contact-card-arrow">&rarr;</span>
               </a>
+              <div style="margin-top: 0.5rem; font-size: 0.82rem; color: #64748b;">
+                24/7 Safety: <a href="mailto:{{ setting('safety_email', 'safety@trevanta.com') }}" style="font-size: 0.82rem; font-weight: 600;">{{ setting('safety_email', 'safety@trevanta.com') }}</a>
+              </div>
             </div>
           </div>
 
@@ -856,7 +859,7 @@
               <ul class="contact-card-features">
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Mon &ndash; Fri &bull; 8:00 AM &ndash; 6:00 PM EST</span>
+                  <span>{{ setting('operating_hours', 'Mon–Fri, 8:30 AM – 6:00 PM EST') }}</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>

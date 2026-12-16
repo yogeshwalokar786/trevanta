@@ -275,12 +275,48 @@
               </div>
 
               <h6 class="font-weight-bold text-primary mb-3 text-sm"><i class="fas fa-map-marker-alt mr-1"></i> Corporate Headquarters Address</h6>
-              <div class="row">
+              <div class="row mb-4">
                 <div class="col-md-12 mb-0">
                   <label for="address_hq" class="font-weight-bold text-dark text-xs text-uppercase mb-1">
                     Corporate Global HQ (Montreal, Canada)
                   </label>
                   <textarea name="address_hq" id="address_hq" rows="2" class="form-control">{{ $settings['address_hq'] ?? '4492 Sainte-Catherine St W, Westmount, QC H3Z 1R7, Canada' }}</textarea>
+                </div>
+              </div>
+
+              <hr class="my-4">
+
+              <h6 class="font-weight-bold text-primary mb-3 text-sm"><i class="fas fa-globe-americas mr-1"></i> USA Office Contact &amp; Address</h6>
+              <div class="row mb-4">
+                <div class="col-md-6 mb-3">
+                  <label for="phone_usa" class="font-weight-bold text-dark text-xs text-uppercase mb-1">USA Phone Number</label>
+                  <input type="text" name="phone_usa" id="phone_usa" class="form-control" value="{{ $settings['phone_usa'] ?? '' }}">
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="usa_email" class="font-weight-bold text-dark text-xs text-uppercase mb-1">USA Office Email</label>
+                  <input type="email" name="usa_email" id="usa_email" class="form-control" value="{{ $settings['usa_email'] ?? '' }}">
+                </div>
+                <div class="col-md-12 mb-0">
+                  <label for="address_usa" class="font-weight-bold text-dark text-xs text-uppercase mb-1">USA Office Address</label>
+                  <textarea name="address_usa" id="address_usa" rows="2" class="form-control">{{ $settings['address_usa'] ?? '' }}</textarea>
+                </div>
+              </div>
+
+              <hr class="my-4">
+
+              <h6 class="font-weight-bold text-primary mb-3 text-sm"><i class="fas fa-globe-asia mr-1"></i> India Office Contact &amp; Address</h6>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="phone_india" class="font-weight-bold text-dark text-xs text-uppercase mb-1">India Phone Number</label>
+                  <input type="text" name="phone_india" id="phone_india" class="form-control" value="{{ $settings['phone_india'] ?? '' }}">
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="india_email" class="font-weight-bold text-dark text-xs text-uppercase mb-1">India Office Email</label>
+                  <input type="email" name="india_email" id="india_email" class="form-control" value="{{ $settings['india_email'] ?? '' }}">
+                </div>
+                <div class="col-md-12 mb-0">
+                  <label for="address_india" class="font-weight-bold text-dark text-xs text-uppercase mb-1">India Office Address</label>
+                  <textarea name="address_india" id="address_india" rows="2" class="form-control">{{ $settings['address_india'] ?? '' }}</textarea>
                 </div>
               </div>
 
@@ -698,7 +734,7 @@
 
               <div class="form-group mb-0">
                 <label for="footer_copyright" class="font-weight-bold text-dark text-xs text-uppercase mb-1">Footer Copyright Notice</label>
-                <input type="text" name="footer_copyright" id="footer_copyright" class="form-control" value="{{ $settings['footer_copyright'] ?? '© 2026 Trevanta International Private Limited. All rights reserved.' }}">
+                <input type="text" name="footer_copyright" id="footer_copyright" class="form-control" value="{{ $settings['footer_copyright'] ?? '© 2026 Trevanta International Inc. All rights reserved. Compliant with 21 CFR Part 11, ICH-GCP, and GDPR.' }}">
               </div>
 
             </div>
