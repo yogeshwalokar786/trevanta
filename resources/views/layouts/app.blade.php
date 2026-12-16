@@ -162,12 +162,9 @@
           {{ setting('footer_about', 'A globally recognized Clinical Research Organization delivering multi-national trial management, high-volume patient recruitment, and comprehensive pharmacovigilance across international regulatory authorities.') }}
         </p>
         <p class="f-contact-info">
-          <strong>USA Office:</strong> {{ setting('address_usa', '8 Sophomore, New York, USA') }}<br>
-          <strong>India Office:</strong> {{ setting('address_india', 'Sai Yash Residence, Plot No. 33/A, Flat No. 401, Vijay / Narendra Nagar, Nagpur, Maharashtra – 440015') }}<br>
-          <strong>USA Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_usa', '+1 (631) 672-0856')) }}">{{ setting('phone_usa', '+1 (631) 672-0856') }}</a><br>
-          <strong>India Hotline:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_india', '7219002090')) }}">{{ setting('phone_india', '7219002090') }}</a><br>
-          <strong>Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a><br>
-          <strong>Safety &amp; ICSR:</strong> <a href="mailto:{{ setting('safety_email', 'safety@trevanta.com') }}">{{ setting('safety_email', 'safety@trevanta.com') }}</a>
+          <strong>Offices:</strong> New York, USA &bull; Nagpur, India<br>
+          <strong>Phone:</strong> <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_usa', '+1 (631) 672-0856')) }}">{{ setting('phone_usa', '+1 (631) 672-0856') }}</a> &bull; <a href="tel:{{ preg_replace('/[^0-9+]/', '', setting('phone_india', '7219002090')) }}">{{ setting('phone_india', '7219002090') }}</a><br>
+          <strong>Email:</strong> <a href="mailto:{{ setting('contact_email', 'info@trevanta.com') }}">{{ setting('contact_email', 'info@trevanta.com') }}</a>
         </p>
 
         @php
