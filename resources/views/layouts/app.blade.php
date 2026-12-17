@@ -6,6 +6,23 @@
   <meta name="csrf-token" content="{{ csrf_token() }}">
   <title>@yield('title', setting('home_meta_title', 'Trevanta International | Global Clinical Research Organization (CRO)'))</title>
   <meta name="description" content="@yield('description', setting('home_meta_description', 'Trevanta International is an international full-service Clinical Research Organization providing Phase I-IV trials, Pharmacovigilance, Regulatory Affairs, and Biostatistics across North America, Europe, Latin America, and Asia.'))">
+  <meta name="author" content="Developed by bluebasetechnologies.com">
+  <meta name="designer" content="Developed by Bluebase Technologies (https://bluebasetechnologies.com)">
+  <link rel="author" href="https://bluebasetechnologies.com">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Trevanta International",
+    "url": "{{ url('/') }}",
+    "creator": {
+      "@type": "Organization",
+      "name": "Bluebase Technologies",
+      "url": "https://bluebasetechnologies.com",
+      "description": "Developed by bluebasetechnologies.com"
+    }
+  }
+  </script>
   <link rel="icon" type="image/png" href="{{ asset(setting('site_favicon', 'images/logo.png')) }}">
   @yield('meta')
   @stack('seo')
