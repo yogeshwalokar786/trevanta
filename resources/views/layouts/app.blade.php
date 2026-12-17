@@ -10,18 +10,18 @@
   <meta name="designer" content="Developed by Bluebase Technologies (https://bluebasetechnologies.com)">
   <link rel="author" href="https://bluebasetechnologies.com">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Trevanta International",
-    "url": "{{ url('/') }}",
-    "creator": {
-      "@type": "Organization",
-      "name": "Bluebase Technologies",
-      "url": "https://bluebasetechnologies.com",
-      "description": "Developed by bluebasetechnologies.com"
-    }
-  }
+  {!! json_encode([
+    '@context' => 'https://schema.org',
+    '@type' => 'WebSite',
+    'name' => 'Trevanta International',
+    'url' => url('/'),
+    'creator' => [
+      '@type' => 'Organization',
+      'name' => 'Bluebase Technologies',
+      'url' => 'https://bluebasetechnologies.com',
+      'description' => 'Developed by bluebasetechnologies.com',
+    ],
+  ], JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_AMP | JSON_HEX_QUOT) !!}
   </script>
   <link rel="icon" type="image/png" href="{{ asset(setting('site_favicon', 'images/logo.png')) }}">
   @yield('meta')
